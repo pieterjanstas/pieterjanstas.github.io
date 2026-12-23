@@ -1,3 +1,76 @@
 theme: minima
+
+# Site identity and URLs
+locale: en-US
 title: Pieter-Jan Stas
-description: Quantum physics researcher interested in using solid-state qubit platforms to build and operate quantum networks
+title_separator: '-'
+name: Pieter-Jan Stas
+description: Quantum physics researcher interested in using solid-state qubit platforms to build and operate quantum networks.
+url: https://pieterjanstas.github.io
+baseurl: ''
+repository: pieterjanstas.github.io
+
+# Author and existing structured metadata
+author:
+  name: Pieter-Jan Stas
+  email: spieterjan@phys.ethz.ch
+social:
+  type: Person
+  name: Pieter-Jan Stas
+  links:
+    - https://scholar.google.com/citations?user=SGj6oIMAAAAJ&hl=en&oi=ao
+atom_feed:
+  path: null
+
+# Source discovery and build behaviour
+future: true
+keep_files:
+- .git
+- .svn
+encoding: utf-8
+markdown_ext: markdown,mkdown,mkdn,mkd,md
+collections: {}
+
+# Markdown conversion
+markdown: kramdown
+highlighter: rouge
+lsi: false
+excerpt_separator: "\n\n"
+incremental: false
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  footnote_nr: 1
+  entity_output: as_char
+  toc_levels: 1..6
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+  enable_coderay: false
+
+# Page layout and styling
+defaults:
+- scope:
+    path: ''
+    type: pages
+  values:
+    layout: single
+
+# Output and existing generated URLs
+permalink: /:categories/:title/
+timezone: America/Los_Angeles
+plugins:
+- jekyll-paginate
+- jekyll-sitemap
+- jekyll-gist
+- jekyll-feed
+- jekyll-redirect-from
+whitelist:
+- jekyll-paginate
+- jekyll-sitemap
+- jekyll-gist
+- jekyll-feed
+- jemoji
+compress_html:
+  clippings: all
+  ignore:
+    envs: development

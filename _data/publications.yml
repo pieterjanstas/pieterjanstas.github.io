@@ -1,0 +1,26 @@
+- id: Stas2026
+  year: 2026
+  order: 1
+  status: published
+  title: Entanglement-assisted non-local optical interferometry in a quantum network
+  authors:
+  - P.-J. Stas
+  - Y.-C. Wei
+  - M. Sirotin
+  - Y. Q. Huan
+  - U. Yazlar
+  - F. Abdo Arias
+  - E. Knyazev
+  - G. Baranes
+  - B. Machielse
+  - S. Grandi
+  - D. Riedel
+  - J. Borregaard
+  - H. Park
+  - M. Loncar
+  - A. Suleymanzade
+  - M. Lukin
+  arxiv_id: '2509.09464'
+  journal_url: https://www.nature.com/articles/s41586-026-10171-w
+  citation: Nature 651, 326–332 (2026)
+  venue_short: Nature

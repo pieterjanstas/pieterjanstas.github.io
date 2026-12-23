@@ -1,0 +1,12 @@
+# Main links: section links work from every page without a JavaScript menu.
+main:
+  - title: "Home"
+    url: /
+  - title: "Research"
+    url: /#research
+  - title: "Education & CV"
+    url: /#education
+  - title: "Publications"
+    url: /publications/
+  - title: "News"
+    url: /news/

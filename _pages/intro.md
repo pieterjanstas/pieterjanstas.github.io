@@ -7,15 +7,44 @@ redirect_from:
   - /about/
   - /about.html
 ---
+{% comment %} The photo and CV link appear once these files exist in the repository. {% endcomment %}
+{% assign photo = site.static_files | where: 'path', '/assets/images/profile.jpg' | first %}
+{% assign cv = site.static_files | where: 'path', '/CV.pdf' | first %}
 
+<header class="profile">
+{% if photo %}<img class="profile-photo" src="{{ photo.path | relative_url }}" alt="Portrait of Pieter-Jan Stas" width="128" height="128">{% endif %}
 <div class="profile-copy">
-<h1 data-intro-title="">Pieter-Jan Stas</h1>
-<p class="profile-email"><a href="mailto:spieterjan@phys.ethz.ch">spieterjan@phys.ethz.ch</a><span aria-hidden="true">·</span><a href="{{ '/CV.pdf' | relative_url }}">CV (PDF)</a></p></div>
-</header>
-<div class="introduction">
-<p>I am a quantum physics researcher interested in using solid-state qubit platforms to build and operate quantum networks."</p>
-<p>I'm a Postdoctoral researcher in Andreas Wallraff's group at ETH Zurich</p>
+<h1>Pieter-Jan Stas</h1>
+<p class="profile-email"><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>{% if cv %}<span aria-hidden="true">·</span><a href="{{ cv.path | relative_url }}">CV (PDF)</a>{% endif %}</p>
 </div>
+</header>
+
+<div class="introduction">
+<p>I am a quantum physics researcher interested in using solid-state qubit platforms to build and operate quantum networks.</p>
+<p>I'm a postdoctoral researcher in Andreas Wallraff's group at ETH Zurich.</p>
+</div>
+
 <section aria-labelledby="research-heading" class="major-section" id="research" tabindex="-1">
 <h2 class="section-heading" id="research-heading">Research</h2>
-<p class="section-links" id="publications"><a href="{{ '/publications/' | relative_url }}">Browse publications</a><span aria-hidden="true">·</span><a href="https://scholar.google.com/citations?user=SGj6oIMAAAAJ&hl=en&oi=ao">Google Scholar</a></p>
+<p class="section-links" id="publications"><a href="{{ '/publications/' | relative_url }}">Browse publications</a><span aria-hidden="true">·</span><a href="https://scholar.google.com/citations?user=SGj6oIMAAAAJ&amp;hl=en">Google Scholar</a></p>
+{% comment %}
+Add research topics here, one block per topic:
+<div class="research-topic">
+<h3>Topic title</h3>
+<p>Description.</p>
+</div>
+{% endcomment %}
+</section>
+
+<section aria-labelledby="education-heading" class="major-section" id="education" tabindex="-1">
+<h2 class="section-heading" id="education-heading">Education &amp; CV</h2>
+<ol class="positions">
+{% for position in site.data.positions %}<li class="position">
+<span class="position-date">{{ position.dates }}</span>
+<div>
+<h3>{{ position.title }}</h3>
+<p class="position-details">{{ position.institution }}</p>
+</div>
+</li>
+{% endfor %}</ol>
+</section>

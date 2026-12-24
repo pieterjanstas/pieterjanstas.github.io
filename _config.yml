@@ -23,6 +23,13 @@ atom_feed:
   path: null
 
 # Source discovery and build behaviour
+include:
+- _pages
+exclude:
+- README.md
+- Gemfile
+- Gemfile.lock
+- vendor
 future: true
 keep_files:
 - .git
@@ -57,7 +64,7 @@ defaults:
 
 # Output and existing generated URLs
 permalink: /:categories/:title/
-timezone: America/Los_Angeles
+timezone: Europe/Zurich
 plugins:
 - jekyll-paginate
 - jekyll-sitemap

@@ -1,0 +1,7 @@
+<header class="masthead">
+<div class="masthead__inner-wrap">
+<nav class="site-nav" aria-label="Main">
+{% for item in site.data.navigation.main %}{% assign section = item.url | split: '#' | last %}<a href="{{ item.url | relative_url }}"{% if item.url == '/' %} data-intro-home{% elsif item.url contains '#' %} data-nav-section="{{ section }}"{% endif %}{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>
+{% endfor %}</nav>
+</div>
+</header>

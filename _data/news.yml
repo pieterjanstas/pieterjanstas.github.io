@@ -1,0 +1,16 @@
+# News items, newest first.
+- date: 2026-03-04
+  title: Quantum memories could help make long-baseline optical astronomy a reality
+  source: Physics World
+  url: https://physicsworld.com/a/quantum-memories-could-help-make-long-baseline-optical-astronomy-a-reality/
+  summary: Coverage of our demonstration of entanglement-assisted optical interferometry with an SiV quantum network.
+- date: 2025-01-21
+  title: Microscopic Manipulation
+  source: Harvard Griffin GSAS
+  url: https://gsas.harvard.edu/news/microscopic-manipulation
+  summary: A profile about my PhD research on quantum networking and my path from physics to engineering and back.
+- date: 2022-11-03
+  title: New research from Harvard and AWS will enable higher temperature operation of quantum communications networks
+  source: AWS Quantum Technologies Blog
+  url: https://aws.amazon.com/blogs/quantum-computing/new-research-from-harvard-and-aws-will-enable-higher-temperature-operation-of-quantum-communications-networks/
+  summary: Coverage of our Science paper on SiV nuclear spin control and high-temperature operation.

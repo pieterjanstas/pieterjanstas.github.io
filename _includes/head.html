@@ -1,0 +1,15 @@
+{% if page.seo_title %}{% assign head_title = page.seo_title %}{% else %}{% assign head_title = page.title | append: ' ' | append: site.title_separator | append: ' ' | append: site.title %}{% endif %}
+{% assign head_description = page.excerpt | default: site.description | strip_html | strip_newlines %}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ head_title | escape }}</title>
+<meta name="description" content="{{ head_description | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ head_title | escape }}">
+<meta property="og:description" content="{{ head_description | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&amp;family=Source+Serif+4:wght@600&amp;display=swap">
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">

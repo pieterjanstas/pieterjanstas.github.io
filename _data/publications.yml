@@ -1,3 +1,24 @@
+# Published and accepted papers. co_first: number of leading authors who are co-first.
+# Within a year, a higher order is shown first.
+- id: Baranes2026
+  year: 2026
+  order: 2
+  status: accepted
+  title: Designing fault-tolerant blind quantum computation
+  authors:
+  - G. Baranes
+  - I. W. Wang
+  - F. Machado
+  - A. Suleymanzade
+  - P.-J. Stas
+  - Y.-C. Wei
+  - S. F. Yelin
+  - J. Borregaard
+  - M. D. Lukin
+  arxiv_id: '2505.21621'
+  journal_url: https://doi.org/10.1103/d396-73sy
+  citation: Accepted in Physical Review X (2026)
+  venue_short: PRX
 - id: Stas2026
   year: 2026
   order: 1
@@ -17,10 +38,246 @@
   - D. Riedel
   - J. Borregaard
   - H. Park
-  - M. Loncar
+  - M. Lončar
   - A. Suleymanzade
-  - M. Lukin
+  - M. D. Lukin
+  co_first: 3
   arxiv_id: '2509.09464'
   journal_url: https://www.nature.com/articles/s41586-026-10171-w
   citation: Nature 651, 326–332 (2026)
   venue_short: Nature
+- id: Yada2025
+  year: 2025
+  order: 2
+  status: published
+  title: Experimentally probing entropy reduction via iterative quantum information transfer
+  authors:
+  - T. Yada
+  - P.-J. Stas
+  - A. Suleymanzade
+  - E. N. Knall
+  - N. Yoshioka
+  - T. Sagawa
+  - M. D. Lukin
+  co_first: 2
+  arxiv_id: '2411.06709'
+  journal_url: https://doi.org/10.1103/5lp2-9sps
+  citation: Physical Review X 15, 031054 (2025)
+  venue_short: PRX
+- id: Wei2025
+  year: 2025
+  order: 1
+  status: published
+  title: Universal distributed blind quantum computing with solid-state qubits
+  authors:
+  - Y.-C. Wei
+  - P.-J. Stas
+  - A. Suleymanzade
+  - G. Baranes
+  - F. Machado
+  - Y. Q. Huan
+  - C. M. Knaut
+  - S. W. Ding
+  - M. Merz
+  - E. N. Knall
+  - U. Yazlar
+  - M. Sirotin
+  - I. W. Wang
+  - B. Machielse
+  - S. F. Yelin
+  - J. Borregaard
+  - H. Park
+  - M. Lončar
+  - M. D. Lukin
+  co_first: 4
+  arxiv_id: '2412.03020'
+  journal_url: https://doi.org/10.1126/science.adu6894
+  citation: Science 388, 509–513 (2025)
+  venue_short: Science
+- id: Knaut2024
+  year: 2024
+  order: 3
+  status: published
+  title: Entanglement of nanophotonic quantum memory nodes in a telecom network
+  authors:
+  - C. M. Knaut
+  - A. Suleymanzade
+  - Y.-C. Wei
+  - D. R. Assumpcao
+  - P.-J. Stas
+  - Y. Q. Huan
+  - B. Machielse
+  - E. N. Knall
+  - M. Sutula
+  - G. Baranes
+  - N. Sinclair
+  - C. De-Eknamkul
+  - D. S. Levonian
+  - M. K. Bhaskar
+  - H. Park
+  - M. Lončar
+  - M. D. Lukin
+  co_first: 5
+  arxiv_id: '2310.01316'
+  journal_url: https://www.nature.com/articles/s41586-024-07252-z
+  citation: Nature 629, 573–578 (2024)
+  venue_short: Nature
+- id: Bersin2024a
+  year: 2024
+  order: 2
+  status: published
+  title: Development of a Boston-area 50-km fiber quantum network testbed
+  authors:
+  - E. Bersin
+  - M. Grein
+  - M. Sutula
+  - R. Murphy
+  - Y. Q. Huan
+  - M. Stevens
+  - A. Suleymanzade
+  - C. Lee
+  - R. Riedinger
+  - D. J. Starling
+  - P.-J. Stas
+  - C. M. Knaut
+  - N. Sinclair
+  - D. R. Assumpcao
+  - Y.-C. Wei
+  - E. N. Knall
+  - B. Machielse
+  - D. D. Sukachev
+  - D. S. Levonian
+  - M. K. Bhaskar
+  - M. Lončar
+  - S. Hamilton
+  - M. Lukin
+  - D. Englund
+  - P. B. Dixon
+  arxiv_id: '2307.15696'
+  journal_url: https://doi.org/10.1103/PhysRevApplied.21.014024
+  citation: Physical Review Applied 21, 014024 (2024)
+  venue_short: PR Applied
+- id: Bersin2024b
+  year: 2024
+  order: 1
+  status: published
+  title: Telecom networking with a diamond quantum memory
+  authors:
+  - E. Bersin
+  - M. Sutula
+  - Y. Q. Huan
+  - A. Suleymanzade
+  - D. R. Assumpcao
+  - Y.-C. Wei
+  - P.-J. Stas
+  - C. M. Knaut
+  - E. N. Knall
+  - C. Langrock
+  - N. Sinclair
+  - R. Murphy
+  - R. Riedinger
+  - M. Yeh
+  - C. J. Xin
+  - S. Bandyopadhyay
+  - D. D. Sukachev
+  - B. Machielse
+  - D. S. Levonian
+  - M. K. Bhaskar
+  - S. Hamilton
+  - H. Park
+  - M. Lončar
+  - M. M. Fejer
+  - P. B. Dixon
+  - D. R. Englund
+  - M. D. Lukin
+  arxiv_id: '2307.08619'
+  journal_url: https://doi.org/10.1103/PRXQuantum.5.010303
+  citation: PRX Quantum 5, 010303 (2024)
+  venue_short: PRX Quantum
+- id: Stas2022
+  year: 2022
+  order: 2
+  status: published
+  title: Robust multi-qubit quantum network node with integrated error detection
+  authors:
+  - P.-J. Stas
+  - Y. Q. Huan
+  - B. Machielse
+  - E. N. Knall
+  - A. Suleymanzade
+  - B. Pingault
+  - M. Sutula
+  - S. W. Ding
+  - C. M. Knaut
+  - D. R. Assumpcao
+  - Y.-C. Wei
+  - M. K. Bhaskar
+  - R. Riedinger
+  - D. D. Sukachev
+  - H. Park
+  - M. Lončar
+  - D. S. Levonian
+  - M. D. Lukin
+  co_first: 3
+  arxiv_id: '2207.13128'
+  journal_url: https://doi.org/10.1126/science.add9771
+  citation: Science 378, 557–560 (2022)
+  venue_short: Science
+- id: Knall2022
+  year: 2022
+  order: 1
+  status: published
+  title: Efficient source of shaped single photons based on an integrated diamond nanophotonic system
+  authors:
+  - E. N. Knall
+  - C. M. Knaut
+  - R. Bekenstein
+  - D. R. Assumpcao
+  - P. L. Stroganov
+  - W. Gong
+  - Y. Q. Huan
+  - P.-J. Stas
+  - B. Machielse
+  - M. Chalupnik
+  - D. Levonian
+  - A. Suleymanzade
+  - R. Riedinger
+  - H. Park
+  - M. Lončar
+  - M. K. Bhaskar
+  - M. D. Lukin
+  arxiv_id: '2201.02731'
+  journal_url: https://doi.org/10.1103/PhysRevLett.129.053603
+  citation: Physical Review Letters 129, 053603 (2022)
+  venue_short: PRL
+- id: Cleland2019
+  year: 2019
+  order: 2
+  status: published
+  title: Mechanical Purcell filters for microwave quantum machines
+  authors:
+  - A. Y. Cleland
+  - M. Pechal
+  - P.-J. C. Stas
+  - C. J. Sarabalis
+  - E. A. Wollack
+  - A. H. Safavi-Naeini
+  arxiv_id: '1905.08403'
+  journal_url: https://doi.org/10.1063/1.5111151
+  citation: Applied Physics Letters 115, 263504 (2019)
+  venue_short: APL
+- id: Luchnikov2019
+  year: 2019
+  order: 1
+  status: published
+  title: Variational autoencoder reconstruction of complex many-body physics
+  authors:
+  - I. A. Luchnikov
+  - A. Ryzhov
+  - P.-J. Stas
+  - S. N. Filippov
+  - H. Ouerdane
+  arxiv_id: '1910.03957'
+  journal_url: https://doi.org/10.3390/e21111091
+  citation: Entropy 21, 1091 (2019)
+  venue_short: Entropy

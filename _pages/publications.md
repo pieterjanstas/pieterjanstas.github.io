@@ -1,14 +1,14 @@
 ---
 permalink: /publications/
 title: "Publications"
-excerpt: "Research papers and preprints by Pieter-Jan Stas."
+excerpt: "Research papers by Pieter-Jan Stas."
 ---
 
 <section class="publications-section publication-page" id="publication-list">
-<div class="publications-intro"><p>Research papers and preprints. <a href="https://scholar.google.com/citations?user=SGj6oIMAAAAJ&hl=en&oi=ao">Google Scholar</a> <span aria-hidden="true">·</span> <a href="{{ '/#research' | relative_url }}">Research overview</a></p>
+<div class="publications-intro"><p>Research papers. <a href="https://scholar.google.com/citations?user=SGj6oIMAAAAJ&amp;hl=en">Google Scholar</a> <span aria-hidden="true">·</span> <a href="{{ '/#research' | relative_url }}">Research overview</a></p>
 <p class="publication-co-first-note"><sup class="publication-co-first-marker" aria-hidden="true">&lowast;</sup> Indicates co-first authors.</p></div>
 {% assign year_groups = site.data.publications | group_by: 'year' | sort: 'name' | reverse %}
-<ol class="publication-list continuous-publications" aria-label="Research papers and preprints, newest first">
+<ol class="publication-list continuous-publications" aria-label="Research papers, newest first">
 {% for group in year_groups %}
 {% assign papers = group.items | sort: 'order' | reverse %}
 {% for paper in papers %}

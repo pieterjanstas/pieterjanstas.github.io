@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="{{ site.locale | default: 'en-US' }}"{% if page.url == '/' %} class="page-home"{% endif %}>
+<head>
+{% include head.html %}
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+{% include header.html %}
+<main id="main" tabindex="-1">
+{% if page.title and page.title != '' %}<h1 class="page-title">{{ page.title | escape }}</h1>{% endif %}
+{{ content }}
+</main>
+{% include footer.html %}
+<script src="{{ '/assets/js/site-navigation.js' | relative_url }}" defer></script>
+</body>
+</html>

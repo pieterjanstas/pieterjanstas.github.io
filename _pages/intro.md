@@ -26,7 +26,7 @@ redirect_from:
 
 <section aria-labelledby="research-heading" class="major-section" id="research" tabindex="-1">
 <h2 class="section-heading" id="research-heading">Research</h2>
-<p class="section-links" id="publications"><a href="{{ '/publications/' | relative_url }}">Browse publications</a><span aria-hidden="true">·</span><a href="https://scholar.google.com/citations?user=SGj6oIMAAAAJ&amp;hl=en">Google Scholar</a></p>
+<p class="section-links" id="publications"><a href="{{ '/publications/' | relative_url }}">Browse publications</a><span aria-hidden="true">·</span><a href="https://scholar.google.com/citations?user=SGj6oIMAAAAJ&amp;hl=en">Google Scholar</a><span aria-hidden="true">·</span><a class="orcid-link" href="https://orcid.org/0000-0002-9880-4562"><img src="{{ '/assets/images/orcid-id.svg' | relative_url }}" alt="" width="16" height="16">ORCID</a></p>
 <div class="research-topic">
 <h3><a href="https://dash.harvard.edu/entities/publication/e8d08e5d-110d-462c-91b7-46dc86427c4a">Distributed Applications of a Solid State Qubit Quantum Network</a></h3>
 <p>PhD thesis, Harvard University, 2026</p>

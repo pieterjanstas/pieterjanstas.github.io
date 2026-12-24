@@ -11,7 +11,8 @@ Jekyll source for the GitHub Pages website at https://pieterjanstas.github.io/.
 | `_data/publications.yml` | Research paper data. |
 | `_pages/publications.md` | Bibliography page. |
 | `_data/news.yml` | News items. |
-| `_pages/news.md` | News page. |
+| `_data/invited_talks.yml` | Invited talks. Quote any value that contains a colon. |
+| `_pages/news.md` | News & more page: news and invited talks. |
 | `_data/navigation.yml` | Main navigation labels. |
 | `CV.pdf` | Add this file and the CV link appears on the homepage. |
 | `assets/images/profile.jpg` | Add this file and the photo appears on the homepage. |

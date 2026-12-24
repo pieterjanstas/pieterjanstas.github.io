@@ -20,8 +20,8 @@ redirect_from:
 </header>
 
 <div class="introduction">
-<p>I am a quantum physics researcher interested in using solid-state qubit platforms to build and operate quantum networks.</p>
-<p>I'm a postdoctoral researcher in Andreas Wallraff's group at ETH Zurich.</p>
+<p>I am a quantum physics researcher interested in using solid-state qubit platforms to build and operate quantum networks. My PhD work in the Lukin lab at Harvard University focused on Silicon-Vacancy centers in diamond nanophotonic cavities quantum networks, while I'm currently a postdoctoral researcher in Andreas Wallraff's group at ETH Zurich working on quantum networking applications with superconducting qubits.</p>
+<p></p>
 </div>
 
 <section aria-labelledby="research-heading" class="major-section" id="research" tabindex="-1">
